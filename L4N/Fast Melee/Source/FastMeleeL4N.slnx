@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FastMeleeL4N/FastMeleeL4N.vcxproj" Id="ab638a32-e994-416f-bff6-255a7228e780" />
+</Solution>
