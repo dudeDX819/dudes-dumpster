@@ -1,4 +1,4 @@
-# Quick Melee
+# [SM] Quick Melee
 
 Permite que você de um ataque corpo a corpo rapido que nem no Call of Duty.
 
