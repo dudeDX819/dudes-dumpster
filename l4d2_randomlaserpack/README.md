@@ -1,4 +1,4 @@
-# Random Laser Pack
+# [SM] Random Laser Pack
 
 Adiciona uma chance de substituir um pacote de munição explosiva/incendiária colocada, em uma caixa de Laser. (customizável)
 
