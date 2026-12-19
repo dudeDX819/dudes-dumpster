@@ -1,4 +1,4 @@
-# Golden Gun
+# [SM] Golden Gun
 
 Te da uma Magnum com uma bala insta-kill via comando de Admin.
 
