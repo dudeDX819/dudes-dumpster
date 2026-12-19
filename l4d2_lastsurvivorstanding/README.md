@@ -1,4 +1,4 @@
-# Last Survivor Standing
+# [SM] Last Survivor Standing
 
 Reimplementa a mecânica do "Último Homem na Terra" de se reviver quando estiver sozinho em campanha.
 
