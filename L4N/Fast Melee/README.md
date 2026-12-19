@@ -3,7 +3,7 @@ Automatically cancels the melee swing animation for you.
 
 Automaticamente cancela a animação de atacar na arma corpo a corpo para você.
 
-<img width="960" height="540" alt="811c2fd4-21a5-4137-9334-404a7c436e81-render-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/2de129d0-1783-4797-877c-8f62949f4d65" />
+<img width="640" height="360" alt="811c2fd4-21a5-4137-9334-404a7c436e81-render-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/2de129d0-1783-4797-877c-8f62949f4d65" />
 
 **Como usar / How to use**
 ```
